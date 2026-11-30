@@ -346,10 +346,10 @@ function f4draw(dt){
   const M=mob(),a=S.get('arch'),A=ARCH[a],L=S.get('L');
   const {c,w,h}=fitCanvas($('f4'),M?1.45:0.45);
   let bx,by,bw,bh,gx,gy,gw,gh;
-  if(M){bx=w*0.1;by=30;bw=w*0.8;bh=h*0.4;gx=44;gy=by+bh+38;gw=w-44-52;gh=h-gy-34;}
-  else{bx=14;by=36;bw=w*0.36;bh=h-by-14;gx=bw+bx+64;gy=14;gw=w-gx-62;gh=h-gy-36;}
+  if(M){bx=w*0.1;by=48;bw=w*0.8;bh=h*0.4;gx=44;gy=by+bh+38;gw=w-44-52;gh=h-gy-34;}
+  else{bx=14;by=54;bw=w*0.36;bh=h-by-14;gx=bw+bx+64;gy=14;gw=w-gx-62;gh=h-gy-36;}
   label(c,A.n,bx,14,{font:F13,color:cssVar('--ink')});
-  label(c,'zatvor kanalni '+A.side+' oʻraydi',bx+bw,14,{align:'right',font:F12,color:cssVar('--ink2')});
+  label(c,'zatvor kanalni '+A.side+' oʻraydi',bx,32,{font:F12,color:cssVar('--ink2')});
   xsec(c,bx,by,bw,bh,a);
   // grafik
   const X=l=>gx+(l-5)/55*gw,Y=v=>gy+(0.5-v)/1.1*gh;
