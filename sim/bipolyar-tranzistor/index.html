@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bipolyar tranzistor</title>
-<meta name="description" content="npn tranzistor qanday kuchaytiradi: emitterdan injeksiya, baza orqali o'tish, kollektorga yig'ilish, γ, α va β koeffitsientlari, Early effekti. 11-bob uchun interaktiv maqola.">
+<meta name="description" content="npn tranzistor qanday kuchaytiradi: emitterdan injeksiya, baza orqali o'tish, kollektorga yig'ilish, γ, α va β koeffitsientlari, Erli effekti. 10-bob uchun interaktiv maqola.">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
-<nav class="bar"><a href="../../">Yarimoʻtkazgichlar fizikasi asoslari</a><span>11-bob</span></nav>
+<nav class="bar"><a href="../../">Yarimoʻtkazgichlar fizikasi asoslari</a><span>10-bob</span></nav>
 <article>
   <header>
-    <p class="kicker">Video dars va tajribalar · 11-bob</p>
+    <p class="kicker">Video dars va tajribalar · 10-bob</p>
     <h1>Bipolyar tranzistor</h1>
     <p class="dek">Bir-biriga juda yaqin turgan ikkita p-n oʻtish qanday qilib kichik baza toki bilan katta kollektor tokini boshqaradi.</p>
   </header>
 
-  <p>Bipolyar tranzistor 1947–1948 yillarda Bell laboratoriyasida yaratilgan va elektronikada inqilob qilgan. «Bipolyar» soʻzi tokni ikki xil tashuvchi — <em class="e">elektronlar</em> va <em class="h">kovaklar</em> — birgalikda tashishini bildiradi. Kitobning 11-bobida tranzistorni tenglamalar orqali oʻrgandik. Bu sahifada uning ichida nima boʻlayotganini koʻramiz.</p>
+  <p>Bipolyar tranzistor 1947–1948 yillarda Bell laboratoriyasida yaratilgan va elektronikada inqilob qilgan. «Bipolyar» soʻzi tokni ikki xil tashuvchi — <em class="e">elektronlar</em> va <em class="h">kovaklar</em> — birgalikda tashishini bildiradi. Kitobning 10-bobida tranzistorni tenglamalar orqali oʻrgandik. Bu sahifada uning ichida nima boʻlayotganini koʻramiz.</p>
 
   <figure class="wide" id="video">
-    <div class="yt"><video controls preload="none" playsinline poster="../../media/video/bob11.jpg" src="../../media/video/bob11.mp4"></video></div>
+    <div class="yt"><video controls preload="none" playsinline poster="../../media/video/bob10.jpg" src="../../media/video/bob10.mp4"></video></div>
     <figcaption><b>Video.</b> Bipolyar tranzistor — video dars.</figcaption>
   </figure>
 
@@ -77,21 +77,21 @@
   <p>Baza toki ikki qismdan iborat: emitterga oʻtgan kovaklar <span class="math">(1 − γ)</span> va bazada rekombinatsiyalangan elektronlar oʻrnini toʻldiruvchi kovaklar <span class="math">γ(1 − α<sub>T</sub>)</span>. Ular qanchalik kichik boʻlsa, β shunchalik katta. α 0,99 dan 0,995 ga oʻzgarsa, β 99 dan 199 ga oshadi: β α ning birga qanchalik yaqinligiga juda sezgir. Odatda β ni injeksiya samaradorligi cheklaydi.</p>
   <aside class="note">Rasmda rekombinatsiya koeffitsienti δ = 1 deb olingan. Haqiqatda E–B kambagʻallashgan sohasidagi rekombinatsiya past toklarda β ni kamaytiradi (Gummel grafigi, 11.4-boʻlim). Emitter juda kuchli legirlanganda taqiqlangan zona torayishi ham γ ni pasaytiradi.</aside>
 
-  <h2>Chiqish xarakteristikalari va Early effekti</h2>
+  <h2>Chiqish xarakteristikalari va Erli effekti</h2>
   <p>Umumiy emitter sxemasida kollektor toki <span class="math">I<sub>C</sub></span> ning <span class="math">V<sub>CE</sub></span> ga bogʻliqligi har xil baza toklari uchun chiziladi. Kichik V<sub>CE</sub> da (0,1–0,2 V) tranzistor <i>toʻyinish</i> rejimida: B–C oʻtish ham toʻgʻri siljigan. Undan yuqorida aktiv rejim boshlanadi va <span class="math">I<sub>C</sub> ≈ βI<sub>B</sub></span>.</p>
-  <p>Ideal tranzistorda aktiv rejimdagi chiziqlar gorizontal boʻlar edi. Lekin V<sub>CE</sub> ortganda B–C kambagʻallashgan sohasi bazaga ham kiradi, neytral baza torayadi, gradiyent oshadi va tok biroz ortadi. Bu — <i>baza kengligi modulyatsiyasi</i> yoki <i>Early effekti</i>. Chiziqlarning davomi V<sub>CE</sub> oʻqini taxminan bitta nuqtada, <span class="math">−V<sub>A</sub></span> da kesadi:</p>
+  <p>Ideal tranzistorda aktiv rejimdagi chiziqlar gorizontal boʻlar edi. Lekin V<sub>CE</sub> ortganda B–C kambagʻallashgan sohasi bazaga ham kiradi, neytral baza torayadi, gradiyent oshadi va tok biroz ortadi. Bu — <i>baza kengligi modulyatsiyasi</i> yoki <i>Erli effekti</i>. Chiziqlarning davomi V<sub>CE</sub> oʻqini taxminan bitta nuqtada, <span class="math">−V<sub>A</sub></span> da kesadi:</p>
   <p style="text-align:center"><span class="math">i<sub>C</sub> = I<sub>C0</sub>(1 + V<sub>CE</sub>/V<sub>A</sub>),&nbsp;&nbsp; r<sub>o</sub> = V<sub>A</sub>/I<sub>C</sub></span></p>
 
   <figure class="wide">
     <div class="stage">
-      <canvas id="f4" aria-label="Chiqish xarakteristikalari va Early kuchlanishi"></canvas>
+      <canvas id="f4" aria-label="Chiqish xarakteristikalari va Erli kuchlanishi"></canvas>
       <div class="ctl c2" id="c4"></div>
       <div class="readout" id="r4"></div>
     </div>
     <figcaption><b>4-rasm.</b> Chapda (telefonda — tepada) — chiqish xarakteristikalari (β = 100). Oʻngda (pastda) — xuddi shu chiziqlar kengroq masshtabda: ularning punktir davomi <span class="math">−V<sub>A</sub></span> nuqtada uchrashadi.</figcaption>
   </figure>
 
-  <p>Early kuchlanishi V<sub>A</sub> qanchalik katta boʻlsa, chiziqlar shunchalik gorizontal va tranzistor ideal tok manbaiga shunchalik yaqin. Buning uchun baza kuchliroq, kollektor esa kuchsizroq legirlanadi — shunda B–C kambagʻallashgan sohasi asosan kollektorga yoyiladi va bazani kam toraytiradi. 1-rasmda V<sub>CB</sub> ni oshirib, neytral baza kengligi qanday kamayishini kuzating.</p>
+  <p>Erli kuchlanishi V<sub>A</sub> qanchalik katta boʻlsa, chiziqlar shunchalik gorizontal va tranzistor ideal tok manbaiga shunchalik yaqin. Buning uchun baza kuchliroq, kollektor esa kuchsizroq legirlanadi — shunda B–C kambagʻallashgan sohasi asosan kollektorga yoyiladi va bazani kam toraytiradi. 1-rasmda V<sub>CB</sub> ni oshirib, neytral baza kengligi qanday kamayishini kuzating.</p>
 
   <h2>Oʻzingizni tekshiring</h2>
   <ol class="ex">

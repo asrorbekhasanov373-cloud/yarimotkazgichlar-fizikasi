@@ -3,34 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MOSFET, FinFET va GAA</title>
-<meta name="description" content="Zatvor kuchlanishi kremniy sirtida qanday qilib oʻtkazuvchi kanal hosil qiladi: MOS tuzilma, n-kanalli MOSFET, chiqish xarakteristikalari, FinFET va GAA. 10-bob uchun interaktiv maqola.">
+<title>MOYa maydoniy tranzistorlar</title>
+<meta name="description" content="Zatvor kuchlanishi kremniy sirtida qanday qilib oʻtkazuvchi kanal hosil qiladi: MOYa tuzilma, n-kanalli MOYa maydoniy tranzistor, chiqish xarakteristikalari, qanotsimon maydoniy tranzistorva toʻliq oʻralgan zatvorli tranzistor. 11-bob uchun interaktiv maqola.">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
-<nav class="bar"><a href="../../">Yarimoʻtkazgichlar fizikasi asoslari</a><span>10-bob</span></nav>
+<nav class="bar"><a href="../../">Yarimoʻtkazgichlar fizikasi asoslari</a><span>11-bob</span></nav>
 <article>
   <header>
-    <p class="kicker">Video dars va tajribalar · 10-bob</p>
-    <h1>MOSFET, FinFET va GAA tranzistorlar</h1>
+    <p class="kicker">Video dars va tajribalar · 11-bob</p>
+    <h1>MOYa maydoniy tranzistorlar</h1>
     <p class="dek">Zatvorga berilgan kuchlanish yupqa oksid orqali kremniy sirtida oʻtkazuvchi kanal yaratadi. Bu oddiy gʻoya milliardlab tranzistorli protsessorlarning asosida turadi.</p>
   </header>
 
-  <p>Metall-oksid-yarimoʻtkazgich maydon tranzistori — MOSFET — zamonaviy elektronikaning eng koʻp tarqalgan asbobi. Uning ishlash prinsipi bitta jumlaga sigʻadi: zatvor kuchlanishi sirtda elektronlar qatlamini paydo qiladi yoki yoʻqotadi va shu bilan istok va stok orasidagi tokni boshqaradi. Bu sahifada avval ikki elektrodli MOS tuzilmani, soʻng toʻliq tranzistorni koʻramiz. Oxirida tranzistorlar nanometr oʻlchamlarga kichrayganda nima uchun yangi shakllar — FinFET va GAA — kerak boʻlganini tushunamiz.</p>
+  <p>Metall–oksid–yarimoʻtkazgich tuzilishli maydoniy tranzistor — qisqacha MOYa maydoniy tranzistor — zamonaviy elektronikaning eng koʻp tarqalgan asbobi. Uning ishlash prinsipi bitta jumlaga sigʻadi: zatvor kuchlanishi sirtda elektronlar qatlamini paydo qiladi yoki yoʻqotadi va shu bilan istok va stok orasidagi tokni boshqaradi. Bu sahifada avval ikki elektrodli MOYa tuzilmani, soʻng toʻliq tranzistorni koʻramiz. Oxirida tranzistorlar nanometr oʻlchamlarga kichrayganda nima uchun yangi shakllar — qanotsimon maydoniy tranzistorva toʻliq oʻralgan zatvorli tranzistor — kerak boʻlganini tushunamiz.</p>
 
   <figure class="wide" id="video">
-    <div class="yt"><video controls preload="none" playsinline poster="../../media/video/bob10.jpg" src="../../media/video/bob10.mp4"></video></div>
-    <figcaption><b>Video.</b> MOSFET, FinFET va GAA tranzistorlar — video dars.</figcaption>
+    <div class="yt"><video controls preload="none" playsinline poster="../../media/video/bob11.jpg" src="../../media/video/bob11.mp4"></video></div>
+    <figcaption><b>Video.</b> MOYa maydoniy tranzistorlar — video dars.</figcaption>
   </figure>
 
 
   <h2>Uch qatlamli kondensator</h2>
-  <p>MOS tuzilma uch qatlamdan iborat: metall (yoki kuchli legirlangan polikremniy) zatvor, yupqa SiO<sub>2</sub> qatlami va p-tur kremniy taglik. Oksid tok oʻtkazmaydi, shuning uchun bu tuzilma kondensatorga oʻxshaydi: zatvorga qanday zaryad berilsa, kremniy sirtida xuddi shuncha qarama-qarshi zaryad paydo boʻladi. Qiziq tomoni — kremniyda bu zaryadni kim tashishi kuchlanishga bogʻliq.</p>
+  <p>MOYa tuzilma uch qatlamdan iborat: metall (yoki kuchli legirlangan polikremniy) zatvor, yupqa SiO<sub>2</sub> qatlami va p-tur kremniy taglik. Oksid tok oʻtkazmaydi, shuning uchun bu tuzilma kondensatorga oʻxshaydi: zatvorga qanday zaryad berilsa, kremniy sirtida xuddi shuncha qarama-qarshi zaryad paydo boʻladi. Qiziq tomoni — kremniyda bu zaryadni kim tashishi kuchlanishga bogʻliq.</p>
   <p>Rasmning yuqori qismida tuzilma kesimi, pastki qismida esa zonalar diagrammasi chizilgan. Zatvor kuchlanishini manfiydan musbatga oshirib, sirtda nima boʻlayotganini kuzating.</p>
 
   <figure class="wide">
     <div class="stage">
-      <canvas id="f1" aria-label="MOS tuzilmada zatvor kuchlanishiga qarab to'planish, kambag'allashish va inversiya"></canvas>
+      <canvas id="f1" aria-label="MOYa tuzilmada zatvor kuchlanishiga qarab to'planish, kambag'allashish va inversiya"></canvas>
       <div class="ctl" id="c1"></div>
       <div class="readout" id="r1"></div>
     </div>
@@ -45,34 +45,34 @@
   <p>Birinchi had — kambagʻallashgan soha zaryadini oksid orqali muvozanatlash uchun kerak boʻlgan kuchlanish, ikkinchisi — tekis zonalar kuchlanishi, uchinchisi — sirt potensialini <span class="math">2φ<sub>fp</sub></span> ga yetkazish. Rasmdagi tuzilma uchun (<span class="math">N<sub>a</sub></span> = 5 × 10¹⁶ sm⁻³, <span class="math">t<sub>ox</sub></span> = 10 nm, <span class="math">V<sub>FB</sub></span> = 0) bu 1,13 V ni beradi.</p>
   <aside class="note">Rasmda ideal tuzilma olingan: <span class="math">V<sub>FB</sub></span> = 0. Real n⁺ polikremniy zatvorli tuzilmada chiqish ishlari farqi va oksid zaryadi tufayli <span class="math">V<sub>FB</sub></span> ≈ −1 V boʻladi va barcha chegaralar shuncha chapga siljiydi. Sirt potensiali Puasson tenglamasining aniq birinchi integralidan topilgan, egilish shakli esa sxematik.</aside>
 
-  <h2>Kanal paydo boʻladi: n-kanalli MOSFET</h2>
-  <p>Endi MOS tuzilmaning ikki yoniga kuchli legirlangan n⁺ sohalar qoʻshamiz: biri — <i>istok</i> (S), ikkinchisi — <i>stok</i> (D). Zatvor kuchlanishi <span class="math">V<sub>GS</sub> &lt; V<sub>T</sub></span> boʻlsa, istok va stok orasida qarama-qarshi ulangan ikkita p-n oʻtish turadi va tok oqmaydi. <span class="math">V<sub>GS</sub> &gt; V<sub>T</sub></span> boʻlganda sirtdagi inversion qatlam ikkala n⁺ sohani tutashtiradi — bu <i>kanal</i>. Stokka musbat <span class="math">V<sub>DS</sub></span> berilsa, elektronlar kanal boʻylab istokdan stokka oqadi.</p>
+  <h2>Kanal paydo boʻladi: n-kanalli MOYa maydoniy tranzistor</h2>
+  <p>Endi MOYa tuzilmaning ikki yoniga kuchli legirlangan n⁺ sohalar qoʻshamiz: biri — <i>istok</i> (S), ikkinchisi — <i>stok</i> (D). Zatvor kuchlanishi <span class="math">V<sub>GS</sub> &lt; V<sub>T</sub></span> boʻlsa, istok va stok orasida qarama-qarshi ulangan ikkita p-n oʻtish turadi va tok oqmaydi. <span class="math">V<sub>GS</sub> &gt; V<sub>T</sub></span> boʻlganda sirtdagi inversion qatlam ikkala n⁺ sohani tutashtiradi — bu <i>kanal</i>. Stokka musbat <span class="math">V<sub>DS</sub></span> berilsa, elektronlar kanal boʻylab istokdan stokka oqadi.</p>
 
   <figure class="wide">
     <div class="stage">
-      <canvas id="f2" aria-label="n-kanalli MOSFET kesimi: kanal hosil bo'lishi va elektronlar oqimi"></canvas>
+      <canvas id="f2" aria-label="n-kanalli MOYa maydoniy tranzistor kesimi: kanal hosil bo'lishi va elektronlar oqimi"></canvas>
       <div class="ctl c2" id="c2"></div>
       <div class="readout" id="r2"></div>
     </div>
-    <figcaption><b>2-rasm.</b> n-kanalli MOSFET kesimi. Koʻk qatlam — inversion kanal, uning qalinligi shu joydagi elektronlar zaryadiga mutanosib. Avval <span class="math">V<sub>GS</sub></span> ni boʻsagʻadan oshiring, keyin <span class="math">V<sub>DS</sub></span> ni oshirib, kanal stok yonida qanday ingichkalashini kuzating.</figcaption>
+    <figcaption><b>2-rasm.</b> n-kanalli MOYa maydoniy tranzistor kesimi. Koʻk qatlam — inversion kanal, uning qalinligi shu joydagi elektronlar zaryadiga mutanosib. Avval <span class="math">V<sub>GS</sub></span> ni boʻsagʻadan oshiring, keyin <span class="math">V<sub>DS</sub></span> ni oshirib, kanal stok yonida qanday ingichkalashini kuzating.</figcaption>
   </figure>
 
   <p>Kanaldagi elektronlar zaryadi zatvor va kanal orasidagi kuchlanishga bogʻliq: <span class="math">Q′<sub>n</sub>(y) = −C<sub>ox</sub>[V<sub>GS</sub> − V<sub>T</sub> − V(y)]</span>. Istok yonida <span class="math">V(y)</span> = 0, stok yonida esa <span class="math">V<sub>DS</sub></span>. Shuning uchun kanal stok tomonga qarab ingichkalashadi. Tok esa kanalning har bir kesimida bir xil boʻlishi kerak — ingichka joyda elektronlar tezroq harakatlanadi. Animatsiyada buni koʻrish mumkin.</p>
   <p><span class="math">V<sub>DS</sub> = V<sub>GS</sub> − V<sub>T</sub></span> boʻlganda stok yonida zaryad nolga tushadi: <i>kanal berkiladi</i> (pinch-off). Bundan katta kuchlanishda berkilish nuqtasi biroz istokka siljiydi, ortiqcha kuchlanish esa stok oldidagi kambagʻallashgan sohaga tushadi. Elektronlar bu sohani kuchli maydonda tez kesib oʻtadi, tok esa deyarli oʻzgarmaydi — bu <i>toʻyinish</i>.</p>
 
   <h2>Chiqish xarakteristikalari</h2>
-  <p>Kanal boʻylab dreyf tokini istokdan stokkacha integrallasak, uzun kanalli MOSFET tenglamasi kelib chiqadi. Chiziqli (triod) sohada:</p>
+  <p>Kanal boʻylab dreyf tokini istokdan stokkacha integrallasak, uzun kanalli MOYa maydoniy tranzistortenglamasi kelib chiqadi. Chiziqli (triod) sohada:</p>
   <p class="math" style="text-align:center;white-space:normal">I<sub>D</sub> = K[2(V<sub>GS</sub> − V<sub>T</sub>)V<sub>DS</sub> − V<sub>DS</sub>²],&nbsp;&nbsp; K = Wμ<sub>n</sub>C<sub>ox</sub>/2L</p>
   <p>Toʻyinish sohasida esa tok <span class="math">V<sub>DS</sub></span> ga bogʻliq emas va zatvor kuchlanishining kvadratiga mutanosib:</p>
   <p class="math" style="text-align:center;white-space:normal">I<sub>D(sat)</sub> = K(V<sub>GS</sub> − V<sub>T</sub>)²,&nbsp;&nbsp; V<sub>DS(sat)</sub> = V<sub>GS</sub> − V<sub>T</sub></p>
 
   <figure class="wide">
     <div class="stage">
-      <canvas id="f3" aria-label="MOSFET chiqish xarakteristikalari oilasi"></canvas>
+      <canvas id="f3" aria-label="MOYa maydoniy tranzistorchiqish xarakteristikalari oilasi"></canvas>
       <div class="ctl c2" id="c3"></div>
       <div class="readout" id="r3"></div>
     </div>
-    <figcaption><b>3-rasm.</b> Uzun kanalli n-MOSFET chiqish xarakteristikalari (K = 1,38 mA/V², V<sub>T</sub> = 0,7 V). Koʻk punktir — toʻyinish chegarasi <span class="math">V<sub>DS</sub> = V<sub>GS</sub> − V<sub>T</sub></span>. Surgichlar 2-rasm bilan bogʻlangan.</figcaption>
+    <figcaption><b>3-rasm.</b> Uzun kanalli n-kanalli MOYa maydoniy tranzistor chiqish xarakteristikalari (K = 1,38 mA/V², V<sub>T</sub> = 0,7 V). Koʻk punktir — toʻyinish chegarasi <span class="math">V<sub>DS</sub> = V<sub>GS</sub> − V<sub>T</sub></span>. Surgichlar 2-rasm bilan bogʻlangan.</figcaption>
   </figure>
 
   <p>Har bir egri chiziq kichik <span class="math">V<sub>DS</sub></span> da deyarli toʻgʻri chiziq — tranzistor zatvor bilan boshqariladigan qarshilikdek ishlaydi. Punktir chiziqdan oʻngda tok gorizontal boʻladi: tranzistor endi tok manbaiga aylanadi. Kuchaytirgichlarda aynan shu soha ishlatiladi; uning kuchaytirish qobiliyati <i>tikkalik</i> <span class="math">g<sub>m</sub> = 2K(V<sub>GS</sub> − V<sub>T</sub>)</span> bilan baholanadi.</p>
@@ -84,7 +84,7 @@
 
   <figure class="wide">
     <div class="stage">
-      <canvas id="f4" aria-label="Planar, FinFET va GAA tranzistorlar kesimi va bo'sag'a kuchlanishining kanal uzunligiga bog'liqligi"></canvas>
+      <canvas id="f4" aria-label="Planar, qanotsimon maydoniy tranzistorva toʻliq oʻralgan zatvorli tranzistortranzistorlar kesimi va bo'sag'a kuchlanishining kanal uzunligiga bog'liqligi"></canvas>
       <div class="btns" id="b4"></div>
       <div class="ctl" id="c4"></div>
       <div class="readout" id="r4"></div>
@@ -92,20 +92,20 @@
     <figcaption><b>4-rasm.</b> Chapda — kanalga perpendikulyar kesim: <span style="color:var(--ink2)">toʻq kulrang</span> — zatvor, och kulrang — dielektrik, <span style="color:var(--elec)">koʻk</span> — kanal joylashgan kremniy sirtlari. Oʻngda — boʻsagʻa kuchlanishining kanal uzunligiga bogʻliqligi (sxematik).</figcaption>
   </figure>
 
-  <p><b>FinFET.</b> Kanal plastinadan tik koʻtarilgan yupqa kremniy «qanot» (fin) da hosil boʻladi, zatvor esa uni uch tomondan — ikki yon va yuqoridan — oʻraydi. Qanot kengligi bir necha nanometr boʻlgani uchun uning ichidagi potensialni deyarli butunlay zatvor boshqaradi. Bonus sifatida bir xil yuzada kanal kengligi ancha katta: <span class="math">W<sub>eff</sub> = 2H<sub>fin</sub> + W<sub>fin</sub></span>. FinFET 22 nm texnologiya avlodida sanoatga kirdi.</p>
-  <p><b>GAA.</b> Kanal yanada qisqarganda uch tomonlama nazorat ham yetmay qoladi. GAA (gate-all-around) tranzistorda kanal bir-birining ustiga joylashgan bir nechta gorizontal kremniy nanoqatlamlardan iborat, zatvor esa har bir qatlamni toʻrt tomondan oʻraydi. Bu eng kichik <span class="math">λ</span> ni va eng kuchli zatvor nazoratini beradi.</p>
-  <aside class="note">4-rasmdagi masshtab uzunliklari (planar 12 nm, FinFET 6 nm, GAA 4 nm) va egri chiziqlar amplitudasi tuzilmalarni solishtirish uchun shartli olingan. Kesimdagi oʻlchamlar: qanot 7 × 50 nm, nanoqatlamlar 30 × 5 nm, qadam 30 nm.</aside>
+  <p><b>qanotsimon maydoniy tranzistor.</b> Kanal plastinadan tik koʻtarilgan yupqa kremniy «qanot» (fin) da hosil boʻladi, zatvor esa uni uch tomondan — ikki yon va yuqoridan — oʻraydi. Qanot kengligi bir necha nanometr boʻlgani uchun uning ichidagi potensialni deyarli butunlay zatvor boshqaradi. Bonus sifatida bir xil yuzada kanal kengligi ancha katta: <span class="math">W<sub>eff</sub> = 2H<sub>fin</sub> + W<sub>fin</sub></span>. qanotsimon maydoniy tranzistor22 nm texnologiya avlodida sanoatga kirdi.</p>
+  <p><b>toʻliq oʻralgan zatvorli tranzistor.</b> Kanal yanada qisqarganda uch tomonlama nazorat ham yetmay qoladi. toʻliq oʻralgan zatvorli tranzistor (gate-all-around) tranzistorda kanal bir-birining ustiga joylashgan bir nechta gorizontal kremniy nanoqatlamlardan iborat, zatvor esa har bir qatlamni toʻrt tomondan oʻraydi. Bu eng kichik <span class="math">λ</span> ni va eng kuchli zatvor nazoratini beradi.</p>
+  <aside class="note">4-rasmdagi masshtab uzunliklari (planar 12 nm, qanotsimon maydoniy tranzistor6 nm, toʻliq oʻralgan zatvorli tranzistor4 nm) va egri chiziqlar amplitudasi tuzilmalarni solishtirish uchun shartli olingan. Kesimdagi oʻlchamlar: qanot 7 × 50 nm, nanoqatlamlar 30 × 5 nm, qadam 30 nm.</aside>
 
   <h2>Oʻzingizni tekshiring</h2>
   <ol class="ex">
     <li>1-rasmda zatvor kuchlanishini asta oshiring. Holat «inversiya» ga oʻtgan kuchlanishni toping va uni <span class="math">V<sub>T</sub> = |Q′<sub>SD</sub>(max)|/C<sub>ox</sub> + 2φ<sub>fp</sub></span> formulasi bilan solishtiring (<span class="math">φ<sub>fp</sub></span> = 0,400 V, <span class="math">x<sub>dT</sub></span> = 0,144 mkm). Nima uchun shundan keyin <span class="math">x<sub>d</sub></span> deyarli oʻzgarmaydi?</li>
     <li>2-rasmda <span class="math">V<sub>GS</sub></span> = 2,0 V qiling. Kanal qaysi <span class="math">V<sub>DS</sub></span> da berkiladi? Toʻyinish tokini formula bilan hisoblang va 3-rasm bilan tekshiring.</li>
-    <li>4-rasmda kanal uzunligini 15 nm qiling. Planar va GAA tranzistorlarda boʻsagʻa kuchlanishi qanchaga pasaydi? Nima uchun qanot va nanoqatlamlarni yupqa qilish <span class="math">λ</span> ni kamaytiradi?</li>
+    <li>4-rasmda kanal uzunligini 15 nm qiling. Planar va toʻliq oʻralgan zatvorli tranzistortranzistorlarda boʻsagʻa kuchlanishi qanchaga pasaydi? Nima uchun qanot va nanoqatlamlarni yupqa qilish <span class="math">λ</span> ni kamaytiradi?</li>
   </ol>
 
   <details><summary>Barcha hisoblangan qiymatlar va model</summary>
     <table class="vals" id="vals"></table>
-    <p>1-rasm: kremniy, T = 300 K, n<sub>i</sub> = 9,65 × 10⁹ sm⁻³, ε<sub>r</sub> = 11,7, SiO<sub>2</sub> uchun ε<sub>r</sub> = 3,9, N<sub>a</sub> = 5 × 10¹⁶ sm⁻³, t<sub>ox</sub> = 10 nm, V<sub>FB</sub> = 0. Sirt potensiali V<sub>G</sub> = φ<sub>s</sub> + Q<sub>s</sub>(φ<sub>s</sub>)/C<sub>ox</sub> tenglamasidan, Q<sub>s</sub> esa Puasson tenglamasining aniq birinchi integralidan topiladi. 2–3-rasmlar: uzun kanalli MOSFET modeli (10.8)–(10.9), K = Wμ<sub>n</sub>C<sub>ox</sub>/2L = 1,38 mA/V², V<sub>T</sub> = 0,7 V. 4-rasm: V<sub>T</sub>(L) = V<sub>T∞</sub> − A·exp(−πL/2λ), V<sub>T∞</sub> = 0,4 V, A = 1,2 V (sxematik). Zarrachalar soni sxematik.</p>
+    <p>1-rasm: kremniy, T = 300 K, n<sub>i</sub> = 9,65 × 10⁹ sm⁻³, ε<sub>r</sub> = 11,7, SiO<sub>2</sub> uchun ε<sub>r</sub> = 3,9, N<sub>a</sub> = 5 × 10¹⁶ sm⁻³, t<sub>ox</sub> = 10 nm, V<sub>FB</sub> = 0. Sirt potensiali V<sub>G</sub> = φ<sub>s</sub> + Q<sub>s</sub>(φ<sub>s</sub>)/C<sub>ox</sub> tenglamasidan, Q<sub>s</sub> esa Puasson tenglamasining aniq birinchi integralidan topiladi. 2–3-rasmlar: uzun kanalli MOYa maydoniy tranzistormodeli (10.8)–(10.9), K = Wμ<sub>n</sub>C<sub>ox</sub>/2L = 1,38 mA/V², V<sub>T</sub> = 0,7 V. 4-rasm: V<sub>T</sub>(L) = V<sub>T∞</sub> − A·exp(−πL/2λ), V<sub>T∞</sub> = 0,4 V, A = 1,2 V (sxematik). Zarrachalar soni sxematik.</p>
   </details>
 </article>
 <footer>«Yarimoʻtkazgichlar fizikasi asoslari» oʻquv qoʻllanmasiga interaktiv ilova. Mualliflar: A. Q. Hasanov, X. Sh. Saparov.</footer>
@@ -308,9 +308,9 @@ function f3draw(){
 }
 
 /* ============ 4-rasm: planar, FinFET, GAA ============ */
-const ARCH={planar:{n:'Planar',lam:12,side:'1 tomondan (yuqoridan)',weff:30,col:'--ev'},fin:{n:'FinFET',lam:6,side:'3 tomondan',weff:107,col:'--acc'},gaa:{n:'GAA (nanoqatlamlar)',lam:4,side:'4 tomondan',weff:210,col:'--elec'}};
+const ARCH={planar:{n:'Tekis',lam:12,side:'1 tomondan (yuqoridan)',weff:30,col:'--ev'},fin:{n:'Qanotsimon',lam:6,side:'3 tomondan',weff:107,col:'--acc'},gaa:{n:'Toʻliq oʻralgan (nanoqatlamlar)',lam:4,side:'4 tomondan',weff:210,col:'--elec'}};
 const VTi=0.4,AV=1.2,VTL=(L,lam)=>VTi-AV*Math.exp(-Math.PI*L/(2*lam));
-buttons($('b4'),S,{key:'arch',options:[['planar','Planar'],['fin','FinFET'],['gaa','GAA']]});
+buttons($('b4'),S,{key:'arch',options:[['planar','Tekis'],['fin','Qanotsimon'],['gaa','Toʻliq oʻralgan']]});
 slider($('c4'),S,{key:'L',label:'Kanal uzunligi L',min:5,max:60,step:0.5,fmt:v=>fmtN(v,1)+' nm'});
 let ph4=0;
 function arrow(c,x0,y0,x1,y1,col){const a=Math.atan2(y1-y0,x1-x0);c.strokeStyle=col;c.fillStyle=col;c.lineWidth=1.5;c.setLineDash([3,3]);c.lineDashOffset=-ph4;
@@ -376,8 +376,8 @@ $('vals').innerHTML=[
   ['φ<sub>fp</sub> = (kT/e)·ln(N<sub>a</sub>/n<sub>i</sub>)',fmtN(pf,3)+' V'],['Maksimal kambagʻallashgan soha x<sub>dT</sub>',fmtN(xdT*1e4,3)+' mkm'],
   ['Oksid sigʻimi C<sub>ox</sub>',fmtE(Cox1,2)+' F/sm²'],['|Q′<sub>SD</sub>(max)| = eN<sub>a</sub>x<sub>dT</sub>',fmtE(Qsd,2)+' Kl/sm²'],
   ['Boʻsagʻa kuchlanishi (1-rasm, V<sub>FB</sub> = 0)',fmtN(VT1,2)+' V'],['Debay uzunligi L<sub>D</sub>',fmtN(LD*1e7,1)+' nm'],
-  ['MOSFET: K = Wμ<sub>n</sub>C<sub>ox</sub>/2L',fmtN(K,2)+' mA/V²'],['MOSFET: V<sub>T</sub>',fmtN(VT,2)+' V'],
-  ['FinFET W<sub>eff</sub> = 2H<sub>fin</sub> + W<sub>fin</sub>','2 × 50 + 7 = 107 nm'],['Masshtab uzunligi λ: planar / FinFET / GAA','12 / 6 / 4 nm']].map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('');
+  ['K = Wμ<sub>n</sub>C<sub>ox</sub>/2L',fmtN(K,2)+' mA/V²'],['V<sub>T</sub>',fmtN(VT,2)+' V'],
+  ['Qanotsimon tranzistor W<sub>eff</sub> = 2H<sub>fin</sub> + W<sub>fin</sub>','2 × 50 + 7 = 107 nm'],['Masshtab uzunligi λ: tekis / qanotsimon / toʻliq oʻralgan','12 / 6 / 4 nm']].map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('');
 S.sub(f3draw);f3draw();
 window.addEventListener('resize',f3draw);onTheme(f3draw);
 document.fonts&&document.fonts.ready.then(f3draw);
