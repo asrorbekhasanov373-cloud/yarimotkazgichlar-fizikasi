@@ -1,6 +1,6 @@
 # Yarimoʻtkazgichlar fizikasi asoslari — raqamli ilova
 
-«Yarimoʻtkazgichlar fizikasi asoslari» oʻquv qoʻllanmasi (A. Hasanov) uchun oʻzbek tilidagi interaktiv simulyatsiyalar.
+«Yarimoʻtkazgichlar fizikasi asoslari» darsligi (A. Q. Hasanov, X. Sh. Saparov) uchun oʻzbek tilidagi interaktiv simulyatsiyalar.
 
 **Sayt:** https://asrorbekhasanov373-cloud.github.io/yarimotkazgichlar-fizikasi/
 
